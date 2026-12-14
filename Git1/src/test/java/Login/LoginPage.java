@@ -11,6 +11,8 @@ public class LoginPage {
 
 	public void passData() {
 
+		String browser = System.getProperty("browser");
+		System.out.println(browser);
 		WebDriver driver = new ChromeDriver();
 		driver.get("https://www.redbus.in");
 		driver.manage().window().maximize();
